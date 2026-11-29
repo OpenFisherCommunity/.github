@@ -2,9 +2,9 @@
 
 # 🎣 OpenFisherCommunity
 
-**俄罗斯钓鱼 4（RF4）私服与社区 Mod 生态**
+**俄罗斯钓鱼 4（RF4）单机模拟与社区 Mod 生态**
 
-*A community-built private-server and modding platform for Russian Fishing 4*
+*A community-built standalone simulator and modding platform for Russian Fishing 4*
 
 [服务器模拟器](https://github.com/OpenFisherCommunity/rf4_server_simulator) · [Mod 框架](https://github.com/OpenFisherCommunity/OFCM) · [社区 Mod 名录](https://github.com/OpenFisherCommunity/OFCM/tree/main/community-mods) · [文档](https://github.com/OpenFisherCommunity/OFCM/tree/main/docs)
 
@@ -19,7 +19,7 @@
 
 - 纯 Go 实现，SQLite 存储，单机即可运行
 - 管理面板支持钓鱼限制调参、物品/邮件/成就运营与 tunables 热更新
-- 面向 **自有私服与离线研究环境**，不连接官方服务器
+- 面向 **单机模拟与离线研究环境**，不连接官方服务器
 
 ### [OFCM](https://github.com/OpenFisherCommunity/OFCM) — OpenFisherCommunityMods
 
@@ -31,7 +31,7 @@ RF4 的 Mod 宿主、治理层与双端内容扩展平台。不把混淆内部�
 - 服务端以 **Overlay** 形式叠加到 `rf4_server_simulator`，不复制上游本体
 - 内置 Web Manager：ZIP 安装、启停、隔离卸载、Trust Store、Hook 状态
 
-> ⚠️ OFCM 与模拟器都只面向你控制的私服或离线环境。不连接官方服务器，
+> ⚠️ OFCM 与模拟器都只面向单机模拟器或离线环境。不连接官方服务器，
 > 不修改或分发 `GameAssembly.dll`，也不承诺 Mod 代码是安全沙箱。
 
 ## 📦 社区 Mod
