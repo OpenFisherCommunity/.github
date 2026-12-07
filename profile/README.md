@@ -6,6 +6,8 @@
 
 *RF4 standalone simulator and modding ecosystem*
 
+[简体中文](#关于我们) · [English](#english)
+
 [![Stars](https://img.shields.io/github/stars/OpenFisherCommunity/rf4_server_simulator?style=flat-square&logo=github)](https://github.com/OpenFisherCommunity/rf4_server_simulator/stargazers)
 [![Latest release](https://img.shields.io/github/v/release/OpenFisherCommunity/rf4_server_simulator?style=flat-square&label=latest)](https://github.com/OpenFisherCommunity/rf4_server_simulator/releases/latest)
 [![License](https://img.shields.io/github/license/OpenFisherCommunity/rf4_server_simulator?style=flat-square)](https://github.com/OpenFisherCommunity/rf4_server_simulator/blob/main/LICENSE)
@@ -67,5 +69,63 @@ OpenFisherCommunity 由玩家、开发者和 Mod 作者共同维护，目标是�
 <div align="center">
 
 如果这些项目对你有帮助，欢迎点 Star、分享给同样喜欢钓鱼与开源的朋友，或者直接参与下一次改进。
+
+</div>
+
+---
+
+## English
+
+OpenFisherCommunity is maintained by players, developers, and mod authors who want to build an open, reproducible, and testable standalone simulator and modding ecosystem for Russian Fishing 4 (RF4).
+
+We focus on local play, learning and research, and trusted LAN environments. We do not provide the game client or unauthorized client assets, and the project is not intended to operate a private server or commercial service.
+
+> Current client compatibility target: **4.0.25034**. The project is free, open source, and under active development. The maintainers do not sell servers, bundles, or installation services, and do not accept payments, donations, or sponsorships.
+
+## Core projects
+
+| Project | Purpose | Who it is for |
+| --- | --- | --- |
+| [rf4_server_simulator](https://github.com/OpenFisherCommunity/rf4_server_simulator) | A local RF4 server simulator covering login, maps, tackle, fishing settlement, progression and collections, trading and crafting, and administration. | Players who want to play, test mechanics, or contribute to the server. |
+| [OFCL](https://github.com/OpenFisherCommunity/OFCL) | Client entry and runtime tools, including the local control center, open-source login tool, LAN connection, and client diagnostics. | Players using the Windows bundle, connecting over a trusted LAN, or troubleshooting the client. |
+| [OFCM](https://github.com/OpenFisherCommunity/OFCM) | A mod host and governance layer supporting managed code, native hooks, declarative content, and server-side sidecars. | Mod authors who want to extend content or maintain the community mod catalog. |
+| [Community mod catalog](https://github.com/OpenFisherCommunity/OFCM/tree/main/community-mods) | A catalog of community-published OFCM mods and repository links. | Players looking for mods and authors sharing their work. |
+
+## Getting started
+
+1. Download the Windows bundle from [Releases](https://github.com/OpenFisherCommunity/rf4_server_simulator/releases/latest).
+2. Follow the [Quick start](https://github.com/OpenFisherCommunity/rf4_server_simulator/blob/main/README.en.md#quick-start) to extract the bundle, configure the client, and start the server.
+3. Read the [documentation](https://github.com/OpenFisherCommunity/rf4_server_simulator/tree/main/docs) before filing an issue in the relevant repository.
+4. To try recently merged features, choose a **Pre-release** Preview build. Back up saves and configuration before updating.
+
+## Community
+
+| Channel | Entry |
+| --- | --- |
+| Discord | [Join OpenFisherCommunity](https://discord.gg/qaEQEG3TS) |
+| QQ group 4 | `1134665746` |
+| QQ group 5 | `1135201674` |
+| Bugs and suggestions | [rf4_server_simulator Issues](https://github.com/OpenFisherCommunity/rf4_server_simulator/issues) |
+| Gameplay and project discussion | [rf4_server_simulator Discussions](https://github.com/OpenFisherCommunity/rf4_server_simulator/discussions) |
+
+When reporting a problem, include the release version, client version, reproduction steps, and logs or screenshots with account IDs, tokens, and personal paths removed.
+
+## Contributing
+
+- **Players**: report gameplay experience and help verify mechanics, reproduce issues, and improve coverage.
+- **Developers**: contribute code, documentation, or regression tests. Read the relevant repository's contribution guide and project conventions first.
+- **Mod authors**: build with OFCM and submit entries to the community mod catalog.
+- **Writers and translators**: improve deployment, gameplay, and debugging documentation, or help with translation and review.
+
+## Project scope
+
+- This is a server simulator. It does not include the game client and does not connect to official servers.
+- It is intended only for local play, learning and research, and trusted LAN environments. Follow applicable laws, game service terms, and the requirements of the relevant rights holders.
+- Some mechanics are locally simulated and do not fully reproduce the original probabilities, ecology, economy, or every event. A protocol response does not mean the corresponding gameplay is complete.
+- Each repository uses the MIT License. See the repository's `LICENSE` for the exact scope.
+
+<div align="center">
+
+If these projects are useful to you, please consider starring or sharing them with other people who enjoy fishing and open source.
 
 </div>
